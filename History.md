@@ -18,8 +18,8 @@
 
 ## References
 * [HyperCard](https://en.wikipedia.org/wiki/HyperCard)
-* [Hyper X-Talk](https://www.hyperxtalk.com)
+* [HyperXTalk](https://www.hyperxtalk.com)
 * [LiveCode](https://www.livecode.com)
-* [MetaCard]()
-* [Open XTalk](https://openxtalk.org/)
+* [MetaCard](https://www.metacard.com)
+* [OpenXTalk](https://openxtalk.org/)
 * [SuperCard](https://en.wikipedia.org/wiki/SuperCard)
