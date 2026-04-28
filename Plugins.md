@@ -2,8 +2,6 @@ Plugins that are compatible with hxt
 
 *(descriptions, screenshots, an index, etc. needed)*
 
-*(probably need sections for libraries/frameworks)*
-
 * [Baker's Assistant](https://github.com/trevordevore/bakers-assistant)
 * [glx2: altermate script editor](https://github.com/mwieder/glx2ScriptEditor)
 * [NavRAD](https://github.com/macMikey/LC-NavRad)
