@@ -7,8 +7,6 @@
 <br/>↓<br/>
 [LiveCode](https://www.livecode.com)
 <br/>↓<br/>
-[OpenXTalk](https://openxtalk.org/)
-<br/>↓<br/>
 [HyperXTalk](https://www.hyperxtalk.com)
 
 
