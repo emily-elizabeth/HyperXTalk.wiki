@@ -1,4 +1,4 @@
 Plugins that are compatible with hxt
-* [revFactor]([GitHub - mwieder/revRefactor: Refactoring support for the LiveCode Script Editor · GitHub](https://github.com/mwieder/revRefactor)
-* [powerDebug](https://ahsoftware.net/PowerTools/PowerDebug.lc)
+* [PowerDebug](https://ahsoftware.net/PowerTools/PowerDebug.lc)
 * [PowerTools](https://ahsoftware.net/PowerTools/PowerTools.lc)
+* [revFactor](https://github.com/mwieder/revRefactor)
