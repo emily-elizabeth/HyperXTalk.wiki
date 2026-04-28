@@ -5,7 +5,6 @@ Plugins that are compatible with hxt
 *(probably need sections for libraries/frameworks)*
 
 * [Baker's Assistant](https://github.com/trevordevore/bakers-assistant)
-* [Levure](https://github.com/trevordevore/levure)
 * [NavRAD](https://github.com/macMikey/LC-NavRad)
 * [PowerDebug: debugger additions](https://github.com/mwieder/PowerDebug)
 * [PowerTools: tool palette replacement](https://github.com/mwieder/PowerTools)
