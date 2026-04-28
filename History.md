@@ -1,4 +1,6 @@
 # History
+
+*words would make this better*
 [HyperCard](https://en.wikipedia.org/wiki/HyperCard)
 <br/>↓<br/>
 [SuperCard](https://en.wikipedia.org/wiki/SuperCard)
