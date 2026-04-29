@@ -1,4 +1,5 @@
-HyperXTalk, as a fork of LiveCode Community, is adding features and improvements that are not present in the original, or in other XTalk variants. Among those are:
+HyperXTalk, as a fork of LiveCode Community, is adding features and improvements that are not present in the original, or in other XTalk variants. If your hxt project is ported to LiveCode or OpenXTalk, your project may break.
+Among those new features are:
 * Support for Dark Mode
 * Hint Text for fields
-* Support for obfuscated password fields
+* Obfuscated password fields
