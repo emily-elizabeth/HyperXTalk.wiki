@@ -3,3 +3,4 @@ Among those new features are:
 * Support for Dark Mode
 * Hint Text for fields
 * Obfuscated password fields
+* Workers
