@@ -5,6 +5,31 @@ Among those new features are:
 
    `set the hintText of field "username" to "Username"`
 * Obfuscated password fields
+   To make a field a password field:
+
+   `set the passwordField of field "Username" to {true | false} `
+
+   To have the show/hide password toggle
+
+   `set the passwordToggle of field to {true | false}`
+
+   If the toggle button is clicked you get the message
+
+   `passwordToggleClicked`
+
+   So all together
+
+```
+      on OpenCard
+         set the passswordField of field "password" to TRUE
+         set the passwordToggle of field "password" to TRUE
+      end OpenCard
+
+      on passwordToggleClicked
+         put "User has shown/hidden the password"
+      end passwordToggleClicked
+```
+
 * Workers
 * User notifications
 * Microseconds and long microseconds
