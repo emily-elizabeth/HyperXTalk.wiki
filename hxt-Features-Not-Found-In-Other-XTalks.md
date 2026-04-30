@@ -4,3 +4,4 @@ Among those new features are:
 * Hint Text for fields
 * Obfuscated password fields
 * Workers
+* User notifications
