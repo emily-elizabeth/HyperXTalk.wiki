@@ -5,3 +5,6 @@ Among those new features are:
 * Obfuscated password fields
 * Workers
 * User notifications
+* Microseconds and long microseconds
+* Toolbars
+* Fields have a cancel/clear button
