@@ -9,3 +9,4 @@ Among those new features are:
 * Toolbars
 * Fields have a cancel/clear button
 * Clicking on an error message in the script editor copies the message to the clipboard
+* If you remember HyperCard, you might have some old HyperCard stacks. If you have some old HyperCard stacks, you probably want to be able to use them. With hxt, you can.
