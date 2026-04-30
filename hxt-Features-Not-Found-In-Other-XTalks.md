@@ -2,6 +2,8 @@ HyperXTalk, as a fork of LiveCode Community, is adding features and improvements
 Among those new features are:
 * Support for Dark Mode
 * Hint Text for fields
+
+   `set the hintText of field "username" to "Username"`
 * Obfuscated password fields
 * Workers
 * User notifications
