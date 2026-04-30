@@ -8,3 +8,4 @@ Among those new features are:
 * Microseconds and long microseconds
 * Toolbars
 * Fields have a cancel/clear button
+* Clicking on an error message in the script editor copies the message to the clipboard
