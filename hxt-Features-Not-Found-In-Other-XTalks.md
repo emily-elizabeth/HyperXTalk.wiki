@@ -47,5 +47,4 @@ Among those new features are:
 * **git and diff friendly project structure or binary stacks**
 * sqldate
 
-* Can maniuplate legacy HyperCard stacks
-* Compatible with OpenXTalk and LiveCode stacks
+* Compatible with LiveCode, OpenXTalk, and legacy HyperCard stacks
