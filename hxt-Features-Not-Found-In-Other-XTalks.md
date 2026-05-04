@@ -32,11 +32,20 @@ Among those new features are:
       end passwordToggleClicked
 ```
 
-* **Workers**
+* **Multithreading via (also unique to hxt) Workers**
 * **User notifications**
 * **Microseconds and long microseconds**
 * **Toolbars**
 * **Fields have a cancel/clear button**
 * **Clicking on an error message in the script editor copies the message to the clipboard**
+* ***Matches** operator
+```
+   "foobar" matches wildcard pattern "b" #true
+   "Foobar" matches regex pattern "^f.*r$" #false
+```
+* **IFF**
+* **git and diff friendly project structure or binary stacks**
+* sqldate
+
 * If you remember HyperCard, you might have some old HyperCard stacks. If you have some old HyperCard stacks, you probably want to be able to use them. With hxt, you can.
 * If you use OpenXTalk, or LiveCode, you can open those stacks, too.
