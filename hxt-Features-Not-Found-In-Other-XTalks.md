@@ -1,6 +1,7 @@
 HyperXTalk, as a fork of LiveCode Community, is adding features and improvements that are not present in the original, or in other XTalk variants. If your hxt project is ported to LiveCode or OpenXTalk, your project may break.
 Among those new features are:
 * **Support for Dark Mode**
+* **Themes**
 * **Hint Text for fields**
 
    `set the hintText of field "username" to "Username"`
