@@ -47,5 +47,5 @@ Among those new features are:
 * **git and diff friendly project structure or binary stacks**
 * sqldate
 
-* If you remember HyperCard, you might have some old HyperCard stacks. If you have some old HyperCard stacks, you probably want to be able to use them. With hxt, you can.
-* If you use OpenXTalk, or LiveCode, you can open those stacks, too.
+* Can maniuplate legacy HyperCard stacks
+* Compatible with OpenXTalk and LiveCode stacks
