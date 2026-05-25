@@ -12,13 +12,13 @@ Explore documentation for this new control in the built-in HyperXTalk Dictionary
 
 ## 📦 Sample Stack Download
 
-Download the example stack here: 👉 [Download PasswordFieldSample.hyperxtalk](https://github.com/RolfKocherhans/ColorPicker/raw/refs/heads/main/_test_stacks/Password%20Field/PasswordFieldSample.hyperxtalk)
+Download the example stack here: 👉 [Download PasswordFieldSample.hyperxtalk](https://github.com/emily-elizabeth/HyperXTalk/raw/refs/heads/main/_test_stacks/Password%20Field/PasswordFieldSample.hyperxtalk)
 
 ---
 
 ## 🖼️ Screenshot
 
-![Password Field Sample](https://github.com/RolfKocherhans/ColorPicker/blob/main/_wiki_images/Password%20Field/PasswordFieldSample.png)
+![Password Field Sample](https://github.com/emily-elizabeth/HyperXTalk/blob/main/_wiki_images/Password%20Field/PasswordFieldSample.png)
 
 ---
 
