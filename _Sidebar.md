@@ -6,9 +6,9 @@
 * [Community Plugins](Plugins)
 
 
-<!-- ****** Start Nested New Features Menu ****** -->
+<!-- ****** Start Nested Release Highlights Menu ****** -->
 <details>
-<summary><b>HyperXTalk Exclusive Features</b></summary>
+<summary><b>Release Highlights</b></summary>
 
 <details>
 <summary><b>0.9.11</b></summary>
@@ -17,6 +17,19 @@
 
 </details>
 </details>
-<!-- ****** End Nested New Features Menu ****** -->
+<!-- ****** End Nested Release Highlights Menu ****** -->
+
+
+
+
+<!-- ****** Start Nested Complete Feature List Menu ****** -->
+<details>
+<summary><b>Complete Feature List (A–Z)</b></summary>
+
+* [Password Field](PasswordField)
+
+</details>
+<!-- ****** End Nested Complete Feature List Menu ****** -->
+
 
 
