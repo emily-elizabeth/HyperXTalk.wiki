@@ -3,7 +3,7 @@
 ## Getting Started
 * [Home](Home)
 * [History](History)
-* [Community Plugins](Plugins)
+* [Community Plugins](Community Plugins)
 
 
 <!-- ****** Start Nested Release Highlights Menu ****** -->
